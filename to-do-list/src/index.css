@@ -1,0 +1,95 @@
+.to-do-list {
+    font-family: system-ui, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+}
+
+h1 {
+    font-size: 4rem;
+}
+
+button {
+    font-size: 1.7rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+    border: none;
+    color: white;
+}
+
+.add-btn, .save-btn, .revert-btn {
+    background-color: #14532D;
+}
+
+.add-btn:hover,
+.save-btn:hover,
+.revert-btn:hover {
+    background-color: #37925b;
+}
+
+.delete-btn,
+.done-btn {
+    background-color: #c8b59d;
+}
+
+.delete-btn:hover,
+.done-btn:hover {
+    background-color: #a79278;
+}
+
+
+.up-btn,
+.down-btn {
+    background-color: #9ebb78;
+}
+
+.up-btn:hover,
+.down-btn:hover {
+    background-color: #88a95d;
+}
+
+
+input[type='text'] {
+    font-size: 1.6rem;
+    padding: 10px;
+    border: 2px solid #14532D;
+    border-radius: 15px;
+    color: #799357;
+}
+
+ol {
+    padding: 0px;
+}
+
+li {
+    font-size: 2rem;
+    font-weight: bold;
+    padding: 15px;
+    background-color: #f5f3ec;
+    margin-bottom: 10px;
+    border: 3px solid #799357;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    
+}
+
+.text {
+    flex: 1;
+    margin-right: 100px;
+}
+
+.delete-btn,
+.up-btn,
+.down-btn,
+.revert-btn,
+.done-btn,
+.save-btn {
+    padding: 8px 12px;
+    font-size: 1.4rem;
+    margin-left: 10px;
+}
